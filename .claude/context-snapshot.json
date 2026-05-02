@@ -1,0 +1,220 @@
+{
+  "timestamp": "2026-05-02T16:24:36.390Z",
+  "products": [
+    {
+      "id": 1,
+      "name": "Ivory Silk Midi Dress",
+      "category": "Dresses",
+      "price": 285,
+      "color": "#F5ECD7",
+      "badge": "New"
+    },
+    {
+      "id": 2,
+      "name": "Midnight Velvet Gown",
+      "category": "Dresses",
+      "price": 520,
+      "color": "#1a1a2e",
+      "badge": "Bestseller"
+    },
+    {
+      "id": 3,
+      "name": "Rose Satin Slip Dress",
+      "category": "Dresses",
+      "price": 195,
+      "color": "#E8A0A0",
+      "badge": null
+    },
+    {
+      "id": 4,
+      "name": "Forest Wrap Dress",
+      "category": "Dresses",
+      "price": 175,
+      "color": "#2D5A3D",
+      "badge": "Sale"
+    },
+    {
+      "id": 5,
+      "name": "Champagne Lace Top",
+      "category": "Tops",
+      "price": 145,
+      "color": "#F7E7C6",
+      "badge": "New"
+    },
+    {
+      "id": 6,
+      "name": "Navy Silk Blouse",
+      "category": "Tops",
+      "price": 125,
+      "color": "#1E3A5F",
+      "badge": null
+    },
+    {
+      "id": 7,
+      "name": "Blush Cashmere Knit",
+      "category": "Tops",
+      "price": 220,
+      "color": "#E8C4B8",
+      "badge": "Bestseller"
+    },
+    {
+      "id": 8,
+      "name": "Cobalt Structured Top",
+      "category": "Tops",
+      "price": 165,
+      "color": "#0047AB",
+      "badge": null
+    },
+    {
+      "id": 9,
+      "name": "Camel Wool Coat",
+      "category": "Outerwear",
+      "price": 680,
+      "color": "#C19A6B",
+      "badge": "New"
+    },
+    {
+      "id": 10,
+      "name": "Black Leather Blazer",
+      "category": "Outerwear",
+      "price": 890,
+      "color": "#2A2A2A",
+      "badge": "Exclusive"
+    },
+    {
+      "id": 11,
+      "name": "Burgundy Trench",
+      "category": "Outerwear",
+      "price": 495,
+      "color": "#722F37",
+      "badge": null
+    },
+    {
+      "id": 12,
+      "name": "Ivory Cashmere Cardigan",
+      "category": "Outerwear",
+      "price": 340,
+      "color": "#F0EBE0",
+      "badge": "Sale"
+    }
+  ],
+  "categories": [
+    "All",
+    "Dresses",
+    "Tops",
+    "Outerwear"
+  ],
+  "store": {
+    "state": [
+      "categoryFilter",
+      "selectedProduct",
+      "tryOnOutfit",
+      "tryOnOpen",
+      "cart",
+      "cartOpen",
+      "checkoutOpen",
+      "orderConfirmed",
+      "cartBadgeAnimate"
+    ],
+    "actions": [
+      "setCategoryFilter",
+      "setSelectedProduct",
+      "setTryOnOutfit",
+      "openTryOn",
+      "closeTryOn",
+      "addToCart",
+      "removeFromCart",
+      "updateQty",
+      "clearCart",
+      "setCartOpen",
+      "setCheckoutOpen",
+      "setOrderConfirmed",
+      "triggerCartBadge"
+    ],
+    "getters": [
+      "cartCount",
+      "cartTotal"
+    ]
+  },
+  "sceneComponents": [
+    "BoutiqueScene.jsx",
+    "ClothingCard.jsx",
+    "FittingRoom.jsx",
+    "Mannequin.jsx",
+    "ProductRack.jsx",
+    "StoreRoom.jsx",
+    "StoreSigns.jsx"
+  ],
+  "uiComponents": [
+    "CartDrawer.jsx",
+    "CheckoutModal.jsx",
+    "Header.jsx",
+    "ProductPanel.jsx",
+    "TryOnModal.jsx"
+  ],
+  "dataFiles": [
+    "products.js"
+  ],
+  "storeFiles": [
+    "useStore.js"
+  ],
+  "allSrcFiles": [
+    "src/App.jsx",
+    "src/components/scene/BoutiqueScene.jsx",
+    "src/components/scene/ClothingCard.jsx",
+    "src/components/scene/FittingRoom.jsx",
+    "src/components/scene/Mannequin.jsx",
+    "src/components/scene/ProductRack.jsx",
+    "src/components/scene/StoreRoom.jsx",
+    "src/components/scene/StoreSigns.jsx",
+    "src/components/ui/CartDrawer.jsx",
+    "src/components/ui/CheckoutModal.jsx",
+    "src/components/ui/Header.jsx",
+    "src/components/ui/ProductPanel.jsx",
+    "src/components/ui/TryOnModal.jsx",
+    "src/data/products.js",
+    "src/main.jsx",
+    "src/store/useStore.js"
+  ],
+  "recentFiles": [
+    "src/App.jsx",
+    "src/components/scene/BoutiqueScene.jsx",
+    "src/components/scene/ClothingCard.jsx",
+    "src/components/scene/FittingRoom.jsx",
+    "src/components/scene/Mannequin.jsx",
+    "src/components/scene/ProductRack.jsx",
+    "src/components/scene/StoreRoom.jsx",
+    "src/components/scene/StoreSigns.jsx",
+    "src/components/ui/CartDrawer.jsx",
+    "src/components/ui/CheckoutModal.jsx",
+    "src/components/ui/Header.jsx",
+    "src/components/ui/ProductPanel.jsx",
+    "src/components/ui/TryOnModal.jsx",
+    "src/data/products.js",
+    "src/main.jsx",
+    "src/store/useStore.js"
+  ],
+  "dependencies": [
+    "@react-three/drei",
+    "@react-three/fiber",
+    "@react-three/postprocessing",
+    "react",
+    "react-dom",
+    "three",
+    "zustand"
+  ],
+  "devDependencies": [
+    "@eslint/js",
+    "@types/react",
+    "@types/react-dom",
+    "@vitejs/plugin-react",
+    "autoprefixer",
+    "eslint",
+    "eslint-plugin-react-hooks",
+    "eslint-plugin-react-refresh",
+    "globals",
+    "postcss",
+    "tailwindcss",
+    "vite"
+  ]
+}
